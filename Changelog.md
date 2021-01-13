@@ -1,3 +1,14 @@
+## 1.6
+
+- Replace `warning` and `notice` properties with the `info` property
+- Add `easterEgg` value on the `tags` property (#20)
+- Add `popup` property (#18)
+
+## 1.5
+
+- Add `integer` type on settings (#16)
+- Set 0 as minimum for `positive_integer` settings type (#17)
+
 ## 1.4
 
 - Add `l10n` property (#14)
