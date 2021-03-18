@@ -1,3 +1,7 @@
+## 1.7
+
+- Add `dynamicDisable` property (#27)
+
 ## 1.6
 
 - Replace `warning` and `notice` properties with the `info` property
