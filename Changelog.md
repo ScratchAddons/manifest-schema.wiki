@@ -1,3 +1,8 @@
+## 1.8
+
+- Add `allowTransparency` property on `settings` property with `color` type (#31)
+- Add additional check for RGBA hex values (#31)
+
 ## 1.7
 
 - Add `dynamicDisable` property (#27)
