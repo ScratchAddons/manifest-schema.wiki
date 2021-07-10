@@ -1,3 +1,7 @@
+## 1.12
+
+- Remove `traps` property
+
 ## 1.11
 
 - Remove `l10n` property
