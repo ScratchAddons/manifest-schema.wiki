@@ -1,6 +1,7 @@
 ## 1.12
 
 - Remove `traps` property
+- Add `html` and `script` property on `popup` property
 
 ## 1.11
 
