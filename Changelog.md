@@ -1,3 +1,7 @@
+## 1.13
+
+- Add `makeHsv` type on `cssManipulator`
+
 ## 1.12
 
 - Remove `traps` property
